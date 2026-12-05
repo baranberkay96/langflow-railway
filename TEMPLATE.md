@@ -1,10 +1,10 @@
-# Langflow v1 AI Agent Builder — Railway template spec
+# Langflow AI Agent Builder — Railway template spec
 
 ## Listing
 
 | Field | Value |
 |---|---|
-| Name | **Langflow v1 AI Agent Builder** (version label `v1` = Langflow major version; releases are tagged `v1.x.y`) |
+| Name | **Langflow AI Agent Builder** (version label `v1` = Langflow major version; releases are tagged `v1.x.y`) |
 | Description | Build agents, RAG pipelines and MCP servers visually, backed by Postgres. (82 chars) |
 | Category | AI/ML |
 | Tags | langflow, agents, rag, mcp, llm, low-code, ai |
